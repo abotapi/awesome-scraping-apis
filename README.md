@@ -88,6 +88,7 @@ Run scrapers without managing servers and proxies.
 - **[Bright Data](https://brightdata.com/)** - Proxy networks, scraping browsers and datasets
 - **[SerpApi](https://serpapi.com/)** - Google and other search engine results as JSON
 - **[FlashData](https://flashdata.dev/)** - Google Search, News, Images, Shopping, Videos and Places plus YouTube search, metadata, existing transcripts and downloads via APIs/MCP; API key and paid credits required.
+- **[SocialMediaScraper](https://socialmediascraper.org/docs)** - Social-data REST API with a public OpenAPI catalogue and separate MIT MCP request previews; data calls require an API key and prepaid credits.
 
 ## Ready-Made Scrapers
 
